@@ -1,0 +1,7 @@
+.loginPage{
+    overflow-x: hidden !important;
+    background-image: url("../assets/Images/background.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}

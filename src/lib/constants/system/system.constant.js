@@ -1,0 +1,4 @@
+export const systemReduxConstants = {
+  SPINNER_ACTIVATE: "SPINNER_ACTIVATE",
+  SPINNER_DEACTIVATE: "SPINNER_DEACTIVATE",
+};

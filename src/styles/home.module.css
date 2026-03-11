@@ -1,0 +1,10 @@
+.mainHeading {
+  background: transparent linear-gradient(360deg, #b769b7 0%, #146c43 60%) 0%
+    0% no-repeat padding-box;
+}
+.secondCard {
+  margin-left: -10;
+}
+.mainTitle {
+  font: normal normal 600 81px/98px Montserrat;
+}

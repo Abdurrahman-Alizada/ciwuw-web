@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.login-background-color {
+  background-color: #061700;
+}
+
+.green-text-color {
+  color: #146c43 !important;
+}
+
+.green-border-color {
+  border-color: #146c43 !important;
+}
+.green-background-color {
+  background-color: #146c43 !important;
+}
+
+.navbar-container {
+  background-color: #efeee5;
+}
+.shop-now {
+  text-align: center;
+  font: normal normal normal 4.5rem/4rem Playfair Display;
+  letter-spacing: 0px;
+  color: #f6f6f6;
+}
+.colors-div input[type="checkbox"]:checked {
+  border-color: black !important;
+}
+
+.custom-checkbox .form-check-input {
+  background-color: white;
+  border-color: #29d30a;
+  box-shadow: none !important;
+}
+
+.custom-checkbox .form-check-input:checked {
+  background-color: #29d30a;
+  border-color: #29d30a;
+  box-shadow: none;
+}
+
+.checkout-form .form-control,
+.form-control:active {
+  box-shadow: none !important;
+  border: none;
+}
+.items-quantity {
+  top: -3%;
+  right: -3%;
+}
+.shop-dropdown .dropdown-toggle::after {
+  position: absolute;
+  top: 50%;
+  right: -5%;
+}
+.shop-dropdown .dropdown-menu[data-bs-popper] {
+  position: absolute;
+  border-radius: 0;
+  width: 100vw;
+  left: 0%;
+}
+
+.shop-dropdown .dropdown-menu {
+  justify-content: center;
+  width: 100vw; /* Makes the dropdown span the entire viewport width */
+  left: 0%;
+  transform: translateX(-50%); /* Centers the dropdown */
+  padding: 0; /* Ensures no additional padding interferes */
+}
+
+.dropdown-container {
+  width: 100%;
+  max-width: 600px; /* Optional: Limit the max-width if needed */
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.dropdown-container .flex {
+  justify-content: space-around;
+  width: 100%;
+}
+
+.dropdown-container .flex .dropdown-item {
+  width: 100%;
+  text-align: center;
+}

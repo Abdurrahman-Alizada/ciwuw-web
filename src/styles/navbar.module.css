@@ -1,0 +1,8 @@
+.navbar-item {
+  text-decoration: none;
+  font-weight: 400;
+}
+.navbar-item:active {
+  color: #2cce0c;
+  font-weight: bold;
+}
